@@ -20,7 +20,7 @@ This should compile the project without errors, and possibly some warnings.
 5. Select menu: PlatformIO, Initialize or Update PlatformIO Project
 6. Select Board: Adruino Mega or Mega 2560 ATmega2560 (Mega 2560)
 7. Click the "Process" button, this creates a platformio.ini file with PlatformIO settings
-8. Copy all ino/cpp/h files into newly creatd "src" directory
+8. Copy all ino/cpp/h files into newly created "src" directory
 9. Select menu: PlatformIO, Build
 
 The downside to PlatformIO is having to put the code files in the "src" directory, possibly a customization can be done to not require this, but that was the simplest way to get things to work.
