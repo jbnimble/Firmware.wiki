@@ -12,6 +12,19 @@ First clone the Firmware repository, then install and setup the IDE of your choi
 
 This should compile the project without errors, and possibly some warnings.
 
+### Using PlatformIO
+1. Download package for [Atom](https://atom.io/)
+2. Follow directions for [installing PlatformIO within Atom](http://docs.platformio.org/en/latest/ide/atom.html#ide-installation)
+3. Within Atom navigate menus: PlatformIO, Open Project Folder...
+4. Select cnc_ctrl_v1 directory
+5. Select menu: PlatformIO, Initialize or Update PlatformIO Project
+6. Select Board: Adruino Mega or Mega 2560 ATmega2560 (Mega 2560)
+7. Click the "Process" button, this creates a platformio.ini file with PlatformIO settings
+8. Copy all ino/cpp/h files into newly creatd "src" directory
+9. Select menu: PlatformIO, Build
+
+The downside to PlatformIO is having to put the code files in the "src" directory, possibly a customization can be done to not require this, but that was the simplest way to get things to work.
+
 ### Using Eclipse Neon C/C++ with Sloeber plugin
 
 TODO: Not ready for consumption yet, creating a new sketch creates a default ino file, and does not appear to use the imported folder's, need to figure out how to use the Firmware's ino file, and not the default. Leaving these steps as most will not change.
